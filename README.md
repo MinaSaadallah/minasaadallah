@@ -1,42 +1,45 @@
 ```text
 $ fastfetch --profile minita
 
-       .-----------------.        minita@ghostty
-      /                 /|        --------------
-     +-----------------+ |        User       :: Mina Saadallah
-     |  .-----------.  | |        Alias      :: Minita
-     |  | >_        |  | |        OS         :: WSL2 // Ubuntu Linux
-     |  |           |  | |        Host       :: Ghostty Terminal
-     |  |  MINITA   |  | |        Role       :: Certified Digital Troublemaker
-     |  '-----------'  | /        Focus      :: Code // Design // Robotics // Chaos
-     +-----------------+          Location   :: Cairo, Egypt
-     | [===]   [o] [o] |          Uptime     :: 24/7 (caffeine, metal & spite)
-     '-----------------'          Status     :: Losing to an AI I trained myself
+           ░                  minita@arch
+          ░▓                  -----------
+         ░█                   OS         :: Arch Linux (btw)
+       ░▒██▒░ ░▒              Host       :: Ghostty Terminal
+  ░▒▒▓██████▓▓█░░             User       :: Mina Saadallah (Minita)
+       ▓█▒  ░██               Role       :: Certified Digital Troublemaker
+     ░░██▓██████▓▒▒░          Focus      :: Code // AI // Robotics // Chaos
+      ▒▒ ░▒██▓░               Location   :: Cairo, Egypt
+           █░                 Uptime     :: 24/7 (espresso & spite)
+          ▓░                  Status     :: Arguing with local models
+          ░                   Shell      :: zsh // fish
 
 $ cat ~/.skills
 
 ┌── [01] LANGUAGES ──────────────────────────────────────────────────────────┐
-│    TypeScript · JavaScript · Python · Dart                                 │
-├── [02] FRONTEND & UI ──────────────────────────────────────────────────────┤
-│    React · Next.js · Vite · shadcn/ui · Tailwind · Flutter                 │
-├── [03] BACKEND & AI ───────────────────────────────────────────────────────┤
-│    Supabase · n8n · PyTorch · Google Apps Script                           │
-├── [04] ENVIRONMENT ────────────────────────────────────────────────────────┤
-│    WSL2 (Linux) · Ghostty · clasp · Git                                    │
+│    TypeScript · JavaScript · Python · C/C++ · Rust · Dart · SQL · Bash     │
+├── [02] FRAMEWORKS & UI ────────────────────────────────────────────────────┤
+│    React · Next.js · Vite · Flutter · Tailwind CSS · shadcn/ui             │
+├── [03] AI & MACHINE LEARNING ──────────────────────────────────────────────┤
+│    PyTorch · Google Colab · Autonomous Agents · Hugging Face               │
+├── [04] BACKEND & CLOUD ────────────────────────────────────────────────────┤
+│    Supabase · PostgreSQL · n8n · Google Apps Script (clasp)                │
+├── [05] ENVIRONMENT & TOOLS ────────────────────────────────────────────────┤
+│    Arch Linux (btw) · Ghostty · Git & GitHub · Docker                      │
 └────────────────────────────────────────────────────────────────────────────┘
 
-$ tail -n 3 /var/log/mindset.log
+$ tail -n 4 /var/log/mindset.log
 
-[01] breaking things, then fixing the things I broke.
-[02] building tools nobody asked for but everyone ends up using.
-[03] losing to an AI I trained myself.
+[INFO]  Breaking things on purpose, then fixing them for dopamine.
+[WARN]  Building tools nobody asked for until everyone relies on them.
+[CRIT]  Losing a 2-hour argument to a model I fine-tuned myself.
+[DEBUG] Powered by Arch Linux, dangerous amounts of espresso, and spite.
 
 $ ping -c 1 minasaadallah.com
 
 ┌── [ NETWORK // CONNECT ] ──────────────────────────────────────────────────┐
 │    Website   :: https://minasaadallah.com                                  │
 │    GitHub    :: https://github.com/MinaSaadallah                           │
-│    Terminal  :: Ghostty // WSL2                                            │
+│    Terminal  :: Ghostty // Arch Linux                                      │
 │    Status    :: 200 OK — online & breaking things                          │
 └────────────────────────────────────────────────────────────────────────────┘
 ```
