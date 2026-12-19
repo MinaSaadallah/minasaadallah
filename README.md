@@ -34,10 +34,10 @@ $ tail -n 4 /var/log/mindset.log
 [CRIT]  Losing a 2-hour argument to a model I fine-tuned myself.
 [DEBUG] Powered by Arch Linux, dangerous amounts of espresso, and spite.
 
-$ ping -c 1 minasaadallah.com
+$ ping -c 1 site-minasaadallah.vercel.app
 
 ┌── [ NETWORK // CONNECT ] ──────────────────────────────────────────────────┐
-│    Website   :: https://minasaadallah.com                                  │
+│    Website   :: https://site-minasaadallah.vercel.app                      │
 │    GitHub    :: https://github.com/MinaSaadallah                           │
 │    Terminal  :: Ghostty // Arch Linux                                      │
 │    Status    :: 200 OK — online & breaking things                          │
